@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two seasons of Egyptian air</title>
+<style>
+:root{--ink:#16212b;--muted:#5b6572;--line:#e4e7eb;--accent:#0f766e;--bg:#fff;--soft:#f6f8f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:52px 24px 80px}
+h1{font-size:35px;line-height:1.15;margin:0 0 10px;letter-spacing:-.022em}
+h2{font-size:21px;margin:52px 0 12px;letter-spacing:-.01em}
+h3{font-size:16px;margin:26px 0 6px}
+p,li{color:#28323d}
+.lede{font-size:18px;color:var(--muted);margin:0 0 30px;max-width:46em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:30px 0}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-size:25px;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--muted)}
+figure{margin:26px 0}
+img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.cairo td{background:#ecfdf5;font-weight:600}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:13px}
+.note{background:var(--soft);border-left:3px solid var(--accent);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15.5px;margin:26px 0}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Two seasons of Egyptian air</h1>
+<p class="lede">Four years of hourly air-quality data for five Egyptian cities, 2023-01-01 to
+2026-11-30: 7,150 city-days, one question. When is the air worst, and why?</p>
+
+<div class="kpis">
+  <div class="kpi"><b>5</b><span>cities, Cairo to Aswan</span></div>
+  <div class="kpi"><b>24</b><span>Cairo mean PM2.5, µg/m³</span></div>
+  <div class="kpi"><b>95%</b><span>of Cairo days above the WHO guideline</span></div>
+  <div class="kpi"><b>61</b><span>µg/m³ in Asyut, the worst city</span></div>
+</div>
+
+<p class="note">The worst day in the record is <b>12 September 2023</b>, when Cairo's daily mean
+PM2.5 reached <b>92 µg/m³</b>, about 6 times the WHO 24-hour
+guideline. Modelled dust that day: 323 µg/m³. It was a dust event, not a traffic day.</p>
+
+<h2>1. The year is a rhythm, not a trend</h2>
+<p>Every column below is a day of the year and every row a year. What repeats is a seasonal shape:
+a dirty winter, a dusty spring, a clean summer. Cairo averages 30 µg/m³ in
+December–February against 21 in June–August. The annual means drift down a
+little over the record, from 27 in 2023 to 23 in
+2026, but one model run cannot tell a real improvement from a change in the model.</p>
+<figure><img src="assets/calendar-cairo.png" alt="calendar-cairo.png"><figcaption>Cairo daily mean PM2.5. Darker cells are worse days. Winter and early spring carry the dark bands; summer is the pale block in the middle.</figcaption></figure>
+
+<h2>2. Two mechanisms, two different problems</h2>
+<p>The seasons are not one problem getting worse and better. They are two problems taking turns.</p>
+<p><b>Winter is combustion and inversion.</b> NO₂, the traffic and heating marker, averages
+<b>41 µg/m³</b> in December–February against
+<b>22</b> in June–August. Cold air sits still over the city and holds
+what it emits.</p>
+<p><b>Spring is dust.</b> Modelled Saharan dust averages <b>25 µg/m³</b>
+in March–May against <b>7</b> in summer, and it produces the extreme
+days: the record's worst day, and most of the dark cells in February to May.</p>
+<p>That distinction is the practical point. A dust day cannot be fixed by a traffic restriction, and a
+still winter day cannot be fixed by waiting for the khamsin.</p>
+<figure><img src="assets/monthly-climatology.png" alt="monthly-climatology.png"><figcaption>Monthly mean PM2.5 by city. Every city sits above the WHO 24-hour guideline in every month, and the shapes differ by latitude.</figcaption></figure>
+<figure><img src="assets/cairo-seasonality.png" alt="cairo-seasonality.png"><figcaption>Cairo, monthly means of PM2.5, modelled Saharan dust and NO₂. Dust peaks in spring; combustion peaks in the coldest months.</figcaption></figure>
+
+<h2>3. A dust belt south of Cairo</h2>
+<p>The five cities are not one country's air. Asyut averages
+<b>61 µg/m³</b>, 3.8
+times Alexandria at 16. The difference is dust: in
+Asyut and Aswan almost every day (95% and
+94%) reaches the modelled dust threshold, against
+9% in Cairo and about 4% on the coast.</p>
+<p>None of the five meets the WHO annual guideline of 5 µg/m³. The cleanest city is still three times
+over it.</p>
+<figure><img src="assets/exceedance.png" alt="exceedance.png"><figcaption>Share of observed days above the WHO 24-hour PM2.5 guideline of 15 µg/m³.</figcaption></figure>
+<table><thead><tr><th>City</th><th>Region</th><th>Mean PM2.5</th><th>Median PM2.5</th><th>% days above 15</th><th>% dust days</th><th>Mean NO₂</th><th>Corr. with wind</th></tr></thead><tbody><tr><td>Asyut</td><td>Upper Egypt</td><td class="num">60.6</td><td class="num">52.7</td><td class="num">96.9</td><td class="num">95.1</td><td class="num">8.4</td><td class="num">0.6</td></tr><tr><td>Aswan</td><td>Southern desert</td><td class="num">36.2</td><td class="num">30.9</td><td class="num">85.6</td><td class="num">93.8</td><td class="num">2.2</td><td class="num">0.6</td></tr><tr class="cairo"><td>Cairo</td><td>Greater Cairo</td><td class="num">24.3</td><td class="num">22.1</td><td class="num">95.0</td><td class="num">9.1</td><td class="num">31.0</td><td class="num">-0.1</td></tr><tr><td>Mansoura</td><td>Nile Delta</td><td class="num">17.9</td><td class="num">15.6</td><td class="num">53.9</td><td class="num">4.8</td><td class="num">14.3</td><td class="num">-0.1</td></tr><tr><td>Alexandria</td><td>Mediterranean coast</td><td class="num">15.9</td><td class="num">13.7</td><td class="num">41.5</td><td class="num">4.2</td><td class="num">13.1</td><td class="num">-0.2</td></tr></tbody></table>
+
+<h2>4. Calm days trap, windy days carry</h2>
+<p>Sorting Cairo's days into equal-count wind-speed bins gives a U, not a line. The calmest days average
+29 µg/m³ because nothing disperses what the city emits. Mid-range winds ventilate best, around 22.
+The windiest days rise again to 25, because the same wind that clears the streets lifts dust off the
+desert. Across all days the plain correlation is only -0.13, which is what a
+U-shape does to a linear statistic.</p>
+<figure><img src="assets/wind.png" alt="wind.png"><figcaption>Cairo: mean PM2.5 by wind-speed bin. Labels give the number of days in each bin.</figcaption></figure>
+
+<h2>5. Methods and limits</h2>
+<ul>
+<li><b>Data.</b> Hourly PM2.5, PM10, dust, NO₂, O₃ and SO₂ from the CAMS reanalysis served by the
+Open-Meteo air-quality API, with daily wind, rain and temperature from the Open-Meteo archive API. No
+key, no scraping. Rebuild the snapshot with <code>python -m air_egypt fetch</code>.</li>
+<li><b>Modelled, not measured.</b> CAMS is a chemical transport model on a grid of roughly 11 km. It
+reproduces the shape of the year well; it is not a reading from a monitor on a specific street. Egypt's
+ground monitoring network is thin, which is exactly why a consistent four-year series has to come from
+a model.</li>
+<li><b>Dust magnitudes.</b> The modelled dust field runs very high over Upper Egypt, where a grid cell
+includes desert surface, and it can exceed PM10 in the same cell. Dust is used here as an indicator of
+episodes and seasonality, not as a street-level concentration.</li>
+<li><b>Daily rule.</b> A day enters the panel only when at least 18 of its 24 hours carry data;
+otherwise it is left missing rather than filled.</li>
+<li><b>Thresholds.</b> WHO 2021 guidelines: 15 µg/m³ for a 24-hour mean, 5 µg/m³ annual. "Dust day"
+means a modelled dust concentration of at least 50 µg/m³ that day, a convention chosen here and stated
+so it can be argued with.</li>
+<li><b>What this cannot say.</b> Nothing here is a source apportionment, a health estimate or a causal
+claim about a policy. NO₂ is a traffic and combustion marker, not a measure of smoke.</li>
+</ul>
+
+<footer>Generated by <code>python -m air_egypt all</code> from
+<a href="https://github.com/mahmoudelbahy79-code/egypt-air-quality">egypt-air-quality</a>.
+Data: CAMS / Open-Meteo (CC BY 4.0). Code and text: MIT.</footer>
+</div>
+</body>
+</html>
